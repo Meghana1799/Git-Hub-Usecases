@@ -16,5 +16,7 @@ jobs:
       - name: Check Running Containers
         run: docker ps
       - name: Test Application
-        run: curl --fail http://localhost:8080
+        run: |
+          sleep 5
+          curl -v --fail http://localhost:8080
   
