@@ -10,5 +10,11 @@ jobs:
       - name: check docker version
         run: docker --version
       - name: build docker image
-        run: docker build -t myapp-latest ./docker
+        run: docker build -t myapp-latest ./Docker
+      - name: Run Docker Container
+        run: docker run -d --name mycontainer -p 8080:80 myapp:latest
+      - name: Check Running Containers
+        run: docker ps
+      - name: Test Application
+        run: curl --fail http://localhost:8080
   
