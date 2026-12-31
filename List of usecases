@@ -1,0 +1,12 @@
+GitHub actions	Write GitHub Action workflow that lists the files in your repository
+GitHub actions	Write a GitHub Action that can only be triggered manually, should not run when the yaml file is updated
+GitHub actions	Write a GitHub Action workflow to build a Docker image from your repository and deploy it to a container
+GitHub actions	Write a workflow to Automatically build and test your code whenever a push changes or create a pull request.
+GitHub actions	Write a workflow to Deploy your application to cloud providers like AWS S3 services
+GitHub actions	Write a workflow to Automatically lint your code to ensure it adheres to coding standards.
+GitHub actions	Write a workflow Triggering Workflows in Another Repository with GitHub Actions
+GitHub actions	Write a workflow to Automatically create releases and upload assets to GitHub Releases.
+GitHub actions	Write a workflow to run only if new files are added in a particular folder
+GitHub actions	Write a workflow to deploy image in kubernetes inside the github action 
+GitHub actions	Write a workflow to run ansible playbook from github actions
+GitHub actions	Write a workflow to Run Python Script in GitHub Actions
