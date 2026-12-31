@@ -2,4 +2,13 @@ name: Deploying Docker image to container
 on: 
   workflow_dispatch:
 jobs:
+  docker-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout repository
+        uses: actions/checkout@v4
+      - name: check docker version
+        run: docker --version
+      - name: build docker image
+        run: docker build -t myapp-latest ./docker
   
